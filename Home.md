@@ -6,15 +6,15 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 3. Identifying the infrastructure needed to support a bioinformatician
 
 # Table of Contents
-[Chapter 1: The Growing Role of Bioinformatics](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics)  
-  * History of the Advanced Molecular Detection (AMD) initiative
-Chapter 2: The State of Bioinformatics in New England  
-Chapter 3: Initiating a bioinformatics project  
+* [Chapter 1: The Growing Role of Bioinformatics](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics)
+  * History of the Advanced Molecular Detection (AMD) initiative  
+* Chapter 2: The State of Bioinformatics in New England  
+* Chapter 3: Initiating a bioinformatics project  
   * Step 1: Defining the project
-Chapter 4: Building bioinformatics capacity  
+* Chapter 4: Building bioinformatics capacity  
   * Collaborate or hire?  
   * Choosing a bioinformatician  
   * Step 2: Setting up compute infrastructure  
-Chapter 5: Building a bioinformatics pipeline  
+* Chapter 5: Building a bioinformatics pipeline  
   * Step 3: Piloting a bioinformatics project  
   * Step 4: Creating a production level pipeline  
