@@ -11,7 +11,7 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 * Chapter 2: The State of Bioinformatics in New England  
 * [Chapter 3: Initiating a bioinformatics project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project)  
   * [Step 1: Defining the project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project#step-1-defining-the-project)  
-* Chapter 4: Building bioinformatics capacity  
+* [Chapter 4: Building bioinformatics capacity](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity)  
   * Collaborate or hire?  
   * Choosing a bioinformatician  
   * Step 2: Setting up compute infrastructure  
