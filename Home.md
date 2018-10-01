@@ -12,9 +12,9 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 * [Chapter 3: Initiating a bioinformatics project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project)  
   * [Step 1: Defining the project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project#step-1-defining-the-project)  
 * [Chapter 4: Building bioinformatics capacity](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity)  
-  * Collaborate or hire?  
-  * Choosing a bioinformatician  
-  * Step 2: Setting up compute infrastructure  
-* Chapter 5: Building a bioinformatics pipeline  
-  * Step 3: Piloting a bioinformatics project  
-  * Step 4: Creating a production level pipeline  
+  * [Collaborate or hire?](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity#collaborate-or-hire)
+  * [Choosing a bioinformatician](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity#choosing-a-bioinformatician)
+  * [Step 2: Setting up compute infrastructure](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity#step-2-setting-up-compute-infrastructure)
+* [Chapter 5: Building a bioinformatics pipeline](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline)  
+  * [Step 3: Piloting a bioinformatics project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline#step-3-piloting-a-bioinformatics-project)  
+  * [Step 4: Creating a production level pipeline](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline#step-4-creating-a-production-level-pipeline)
