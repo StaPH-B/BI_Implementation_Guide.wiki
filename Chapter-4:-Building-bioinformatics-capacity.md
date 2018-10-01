@@ -157,7 +157,7 @@ If the public health laboratory decides to hire a bioinformatician, they should 
   </tbody>
 </table>
 
-<sub>Table 2. General set up requirements for in-house bioinformatics analyses.</sub>  
+<sub>**Table 2**. General set up requirements for in-house bioinformatics analyses.</sub>  
 
 A bioinformatician will need compute solutions for analyses and storage. A minimal computer will ideally have a 64-bit Linux operating system (OS) with at least 16 GB of RAM{28820135}. However, the amount of RAM will depend on the i) quantity of data and ii) type of analyses. For example, assembly of sequencing reads into genomes is much more computationally intensive than alignment of reads to genomes. Storage will depend both on the rate that data is generated as well as the number of databases stored. Both the compute engine and storage can either be bought or rented: the former involves buying the physical machine and setting it up in-house, while the latter may involve i) collaborating with a university or institution and using their compute cluster, or ii) purchasing cloud services. The former gives the PHL complete control over the machine and data, but will require IT support for machine maintenance, security, and networking (see below). In contrast, the latter usually comes with dedicated IT staff. In both cases, the PHL will have to write a data policy, in order to determine what data is allowed on the compute machine (whether it is internal or external), as well as how sequencing data and metadata are separated.  
 
