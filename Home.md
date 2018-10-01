@@ -6,4 +6,4 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 3. Identifying the infrastructure needed to support a bioinformatician
 
 # Table of Contents
-[Chapter 1: The Growing Role of Bioinformatics](Chapter 1: The growing role of bioinformatics)
+[Chapter 1: The Growing Role of Bioinformatics](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics)
