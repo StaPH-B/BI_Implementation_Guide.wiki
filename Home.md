@@ -8,7 +8,7 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 # Table of Contents
 * [Chapter 1: The Growing Role of Bioinformatics](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics)
   * [History of the Advanced Molecular Detection (AMD) initiative](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics#history-of-the-advanced-molecular-detection-amd-initiative)  
-* Chapter 2: The State of Bioinformatics in New England  
+* [Chapter 2: The State of Bioinformatics in New England](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-2:-The-state-of-bioinformatics-in-New-England)
 * [Chapter 3: Initiating a bioinformatics project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project)  
   * [Step 1: Defining the project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-3:-Initiating-a-bioinformatics-project#step-1-defining-the-project)  
 * [Chapter 4: Building bioinformatics capacity](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-4:-Building-bioinformatics-capacity)  
