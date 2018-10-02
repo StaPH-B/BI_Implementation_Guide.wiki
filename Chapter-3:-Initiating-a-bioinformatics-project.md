@@ -1,3 +1,5 @@
+# 4 Steps to Defining a Bioinformatics Project
+
 As a combination, sequencing and bioinformatics combined can be seen as a laboratory developed test (LDT). Overall, developing the test should follow these steps:
 
 
