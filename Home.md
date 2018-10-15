@@ -21,3 +21,4 @@ For any questions, she can be contacted at tyhsu389(at)gmail(dot)com.
 * [Chapter 5: Building a bioinformatics pipeline](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline)  
   * [Step 3: Piloting a bioinformatics project](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline#step-3-piloting-a-bioinformatics-project)  
   * [Step 4: Creating a production level pipeline](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-5:-Building-a-bioinformatics-pipeline#step-4-creating-a-production-level-pipeline)
+* [Chapter 6: Learning from the bioinformatics leader laboratories](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-6:-Learning-from-the-bioinformatics-leader-laboratories)
