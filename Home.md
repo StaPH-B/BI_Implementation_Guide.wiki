@@ -5,7 +5,7 @@ This bioinformatics implementation guide was written by Tiffany Hsu during her A
 2. Determining whether they need a bioinformatician (or not)
 3. Identifying the infrastructure needed to support a bioinformatician
 
-For any questions, she can be contacted at tyhsu389 at gmail .com.
+For any questions, she can be contacted at tyhsu389(at)gmail(dot)com.
 
 # Table of Contents
 * [Chapter 1: The Growing Role of Bioinformatics](https://github.com/StaPH-B/BI_Implementation_Guide/wiki/Chapter-1:-The-growing-role-of-bioinformatics)
