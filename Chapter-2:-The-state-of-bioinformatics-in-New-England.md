@@ -7,8 +7,10 @@ MA State Laboratory, in partnership with the Broad Institute of MIT and Harvard,
 * June 5, 2018 – Introduction to Cloud Computing
 * June 19, 2018 – Wrap Up
 
-![](https://github.com/StaPH-B/BI_Implementation_Guide/blob/master/figures/Figure2_Implementation/Figure2_Implementation.png)
-<sub>**Figure 2.** Implementation of bioinformatics in a public health laboratory. A. Public health laboratories (PHL) receive samples from multiple institutions, including sentinel labs, homes, shops, and restaurants. Samples are then processed by the laboratory, and results are analyzed by epidemiologists to determine if any public health action is needed. B. In contrast, samples designated for sequencing would need to be processed through bioinformatics pipelines before being summarized for epidemiologists. IT would need to provide support to all three groups for secure reporting. C. One example of the workflow in B) is through PulseNet. Laboratories sequence the sample (and run PFGE), sequences are sent to CDC for bioinformatics analyses, and returned to epidemiologists in the format of dendograms.</sub>
+
+![](https://github.com/StaPH-B/BI_Implementation_Guide/blob/master/figures/Figure3_NEEPHLDWorkflow/Figure3_NEEPHLD.png)
+<sub>Figure 3. Understanding bioinformatics implementation in the New England States. The NEEPHLD bioinformatics call series was designed to assess bioinformatics implementation status (for e.g, how was the workflow in Figure 2 implemented?), identify common barriers to implementation, and provide an introduction to cloud computing.</sub>
+
 
 Of the 9 states in the NEEPHLD consortium, 7 states participated in at least 1 of the NEEPHLD bioinformatics calls. Call participants included laboratory supervisors, bioinformaticians, IT staff, and directors. We found that all 7 states had MiSeq sequencing capability, and participated in CDC programs such as PulseNet, National Antimicrobial Resistance Monitoring System (NARMS), Global Health Outbreak and Surveillance Technology (GHOST), and CaliciNet. States involved in PulseNet had laboratory staff that could both process samples and perform bioinformatics analyses through BioNumerics versions 6 and 7. Other popular graphical user interfaces (GUI) for bioinformatics included the CLC Genomics Workbench (CT, MA, ME), as well as Geneious and Galaxy (both at NY). 4 states had dedicated bioinformatics staff.  
 
