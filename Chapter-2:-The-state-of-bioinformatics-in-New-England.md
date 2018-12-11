@@ -1,4 +1,4 @@
-MA State Laboratory, in partnership with the Broad Institute of MIT and Harvard, hosted a series of 6 calls with the Northeast Environmental and Public Health Laboratory Directors (NEEPHLD). As of 2017, NEEPHLD consists of the states CT, MA, ME, NH, NY, RI, VT, NYC, and NJ{citation}. The calls were funded by a CDC ELC grant, and discussed bioinformatics topics relevant to application of NGS within public health laboratories, including:
+MA State Laboratory, in partnership with the Broad Institute of MIT and Harvard, hosted a series of 6 calls with the Northeast Environmental and Public Health Laboratory Directors ([NEEPHLD](https://www.aphl.org/aboutAPHL/publications/Documents/QS-2017Aug-Regional-Network-Update.pdf)). As of 2017, NEEPHLD consists of the states CT, MA, ME, NH, NY, RI, VT, NYC, and NJ{citation}. The calls were funded by a CDC ELC grant, and discussed bioinformatics topics relevant to application of NGS within public health laboratories, including:
 
 * April 10, 2018 – Overview of State Infrastructure
 * April 24, 2018 – Network Architecture
@@ -9,7 +9,7 @@ MA State Laboratory, in partnership with the Broad Institute of MIT and Harvard,
 
 
 ![](https://github.com/StaPH-B/BI_Implementation_Guide/blob/master/figures/Figure3_NEEPHLDWorkflow/Figure3_NEEPHLD.png)
-<sub>Figure 3. Understanding bioinformatics implementation in the New England States. The NEEPHLD bioinformatics call series was designed to assess bioinformatics implementation status (for e.g, how was the workflow in Figure 2 implemented?), identify common barriers to implementation, and provide an introduction to cloud computing.</sub>
+<sub>**Figure 3. Understanding bioinformatics implementation in the New England States.** The NEEPHLD bioinformatics call series was designed to assess bioinformatics implementation status (for e.g, how was the workflow in Figure 2 implemented?), identify common barriers to implementation, and provide an introduction to cloud computing.</sub>
 
 
 Of the 9 states in the NEEPHLD consortium, 7 states participated in at least 1 of the NEEPHLD bioinformatics calls. Call participants included laboratory supervisors, bioinformaticians, IT staff, and directors. We found that all 7 states had MiSeq sequencing capability, and participated in CDC programs such as PulseNet, National Antimicrobial Resistance Monitoring System (NARMS), Global Health Outbreak and Surveillance Technology (GHOST), and CaliciNet. States involved in PulseNet had laboratory staff that could both process samples and perform bioinformatics analyses through BioNumerics versions 6 and 7. Other popular graphical user interfaces (GUI) for bioinformatics included the CLC Genomics Workbench (CT, MA, ME), as well as Geneious and Galaxy (both at NY). 4 states had dedicated bioinformatics staff.  
