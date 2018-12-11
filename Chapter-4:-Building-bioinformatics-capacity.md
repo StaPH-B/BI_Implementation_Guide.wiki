@@ -9,16 +9,16 @@ There are 4 main questions that should be asked before deciding which option to 
 
 
 ![](https://github.com/StaPH-B/BI_Implementation_Guide/blob/master/figures/Figure5_BIHiring/Figure5_BIHiring.png)
-<sub>Figure 5. Flowchart for deciding whether to collaborate with or hire a bioinformatician. A laboratory should consider these four steps in sequential order. Each question can be answered “yes” or “no”. If at any time, the answer leads to the pink arrows, the PHL should consider consulting instead. If all four elements have answers that follow the black arrows, the PHL should consider hiring.</sub>
+<sub>**Figure 5. Flowchart for deciding whether to collaborate with or hire a bioinformatician.** A laboratory should consider these four steps in sequential order. Each question can be answered “yes” or “no”. If at any time, the answer leads to the pink arrows, the PHL should consider consulting instead. If all four elements have answers that follow the black arrows, the PHL should consider hiring.</sub>
 
 
 # Choosing a bioinformatician  
-Regardless of whether the laboratory chooses to collaborate or hire, the laboratory will need to consider the type of bioinformatician needed (**Figure 6**). Bioinformatics is an interdisciplinary field, where bioinformaticians may specialize on specific molecules (DNA, RNA, proteins, metabolites) and/or organisms (viruses, bacteria, fungi, or human). For example, a bioinformatician that understands gene expression profiling may not necessarily know how to predict protein structure or a cell’s metabolic activity, and the tools used for microbial DNA may differ from that of human DNA. Furthermore, bioinformaticians will be more familiar with wet laboratory techniques, others with mathematics or statistics, and others with computer science or informatics. It will be up to the PHL to determine the type of bioinformatician will be the best fit for the laboratory.  
+Regardless of whether the laboratory chooses to collaborate or hire, the laboratory will need to **consider the type of bioinformatician needed** (**Figure 6**). Bioinformatics is an interdisciplinary field, where bioinformaticians may specialize on specific molecules (DNA, RNA, proteins, metabolites) and/or organisms (viruses, bacteria, fungi, or human). For example, a bioinformatician that understands gene expression profiling may not necessarily know how to predict protein structure or a cell’s metabolic activity, and the tools used for microbial DNA may differ from that of human DNA. Furthermore, bioinformaticians will be more familiar with wet laboratory techniques, others with mathematics or statistics, and others with computer science or informatics. It will be up to the PHL to determine the type of bioinformatician will be the best fit for the laboratory.  
 
 ![](https://github.com/StaPH-B/BI_Implementation_Guide/blob/master/figures/Figure6_BITypes/Birney_diamonds_and_whiskers.png)
-<sub>Figure 6. Different types of bioinformaticians. Provided by Ewan Birney of EMBL-EBI at ftp://ftp.ebi.ac.uk/pub/training/2018/Bioinformatics_for_Core_Facilities_Managers/Day_2/Ewan_Birney_data_challenges.</sub>  
+<sub>**Figure 6. Different types of bioinformaticians.** Provided by Ewan Birney of EMBL-EBI at ftp://ftp.ebi.ac.uk/pub/training/2018/Bioinformatics_for_Core_Facilities_Managers/Day_2/Ewan_Birney_data_challenges.</sub>  
 
-How can a PHL determine what type of bioinformatician to hire? Bioinformatics is an interdisciplinary field, where bioinformaticians are often a “jack-of-many-trades”, but “master of none”. A PHL can safely assume that a bioinformatician knows how to analyze large biological datasets (as in Step 3 of Figure 4), but should screen for the bioinformatician’s specialty. In contrast, a PHL cannot assume that the bioinformatician can independently generate project ideas, set up compute infrastructure, or develop production level pipelines (as in Steps 1, 2, or 4 of **Figure 4**). Some bioinformaticians with wet laboratory training or biological backgrounds will be better at communicating with the laboratory and epidemiology divisions (Step 1, **Figure 4**), whereas a bioinformatician with a computer science or information technology background will be better at choosing and setting up compute infrastructure (Step 2, Figure 4). Listed below are skills bioinformaticians may need to work in a public health setting, but not necessarily have. If they do not have these skills, the laboratory should hire or identify support staff (columns 3 or 4) that can help achieve the project tasks and objectives (**Table 1**).
+How can a PHL determine what type of bioinformatician to hire? Bioinformatics is an interdisciplinary field, where bioinformaticians are often a “jack-of-many-trades”, but “master of none”. A PHL can safely assume that a bioinformatician knows how to analyze large biological datasets (as in Step 3 of **Figure 4**), but should screen for the bioinformatician’s specialty. In contrast, a PHL cannot assume that the bioinformatician can independently generate project ideas, set up compute infrastructure, or develop production level pipelines (as in Steps 1, 2, or 4 of **Figure 4**). Some bioinformaticians with wet laboratory training or biological backgrounds will be better at communicating with the laboratory and epidemiology divisions (Step 1, **Figure 4**), whereas a bioinformatician with a computer science or information technology background will be better at choosing and setting up compute infrastructure (Step 2, **Figure 4**). Listed below are skills bioinformaticians may need to work in a public health setting, but not necessarily have. If they do not have these skills, the laboratory should hire or identify support staff (columns 3 or 4) that can help achieve the project tasks and objectives (**Table 1**).
 
 <table>
   <tbody>
@@ -111,65 +111,16 @@ How can a PHL determine what type of bioinformatician to hire? Bioinformatics is
   </tbody>
 </table>
 
-<sub>**Table 1**. Skills and other professionals a bioinformatician may need. Since bioinformatics is an interdisciplinary field, bioinformaticians may have a range of skills ranging from laboratory experience to database management. When collaborating or hiring, laboratories should assess what skills they may need for their project goals (column 2). If the bioinformatician does not have these skills, they may have to collaborate with other professionals (titles in column 3).</sub>
+<sub>**Table 1. Skills and other professionals a bioinformatician may need.** Since bioinformatics is an interdisciplinary field, bioinformaticians may have a range of skills ranging from laboratory experience to database management. When collaborating or hiring, laboratories should assess what skills they may need for their project goals (column 2). If the bioinformatician does not have these skills, they may have to collaborate with other professionals (titles in column 3).</sub>
 
-# Step 2: Setting up compute infrastructure  
-If the public health laboratory decides to hire a bioinformatician, they should have in place or be ready to obtain compute infrastructure, which includes i) computer(s) with enough power, ii) a network with appropriate speeds, iii) adequate storage space for data, and iv) a data policy. If the bioinformatician needs IT support (**Table 1**), they should have the needed contacts. 
+# Going Rogue: Not hiring a bioinformatician
+Some laboratories may not have the budget or the need to hire a bioinformatician. That is okay! Bioinformaticians are expensive, and should only be needed if you need to consistently modify existing or write new pipelines (**Figure 5**). If this is the case, laboratory staff should at the minimum be trained on how to:
+* Run pipelines via graphical user interfaces (such as BioNumerics) and basic command line, and understand how they are related
+* Solid understanding of the biological concepts underlying the bioinformatic tools
+* Basic understanding of how to manipulate the bioinformatic tools for troubleshooting
+* Interpret the results for epidemiologists
 
-<table>
-  <tbody>
-    <tr>
-      <th>Need to Obtain</th>
-      <th>Purpose(s)</th>
-    </tr>
-    <tr>
-      <td valign="top">Computer(s)</td>
-      <td valign="top">
-        <ul>
-          <li>Run bioinformatics analyses</li>
-        </ul>
-      </td>
-    </tr>
-      <td valign="top">Network with appropriate speeds</td>
-      <td valign="top">
-        <ul>
-          <li>Download/upload data from public databases (NCBI) and collaborators</li>
-          <li>Move data between sequencers and compute engine</li>
-        </ul>
-      </td>
-    <tr>
-      <td valign="top">Data policy</td>
-      <td valign="top">
-        <ul>
-          <li>Governs the safety and security of data by determining:
-            <ul>
-              <li>How sequencing and metadata are separated within the state</li>
-              <li>What sequences or metadata are uploaded to public databases in NCBI, or used in research</li>
-              <li>Material transfer agreements (MTA) or sequencing transfers with external partners</li>
-          </li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">Personnel</td>
-      <td valign="top">
-        <ul>
-          <li>Depending on the skills the bioinformatician has (outlined in Table 1), s/he may need to work with laboratory staff, epidemiologists, and IT.</li>
-        </ul>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<sub>**Table 2**. General set up requirements for in-house bioinformatics analyses.</sub>  
-
-A bioinformatician will need compute solutions for analyses and storage. A minimal computer will ideally have a 64-bit Linux operating system (OS) with at least 16 GB of RAM{28820135}. However, the amount of RAM will depend on the i) quantity of data and ii) type of analyses. For example, assembly of sequencing reads into genomes is much more computationally intensive than alignment of reads to genomes. Storage will depend both on the rate that data is generated as well as the number of databases stored. Both the compute engine and storage can either be bought or rented: the former involves buying the physical machine and setting it up in-house, while the latter may involve i) collaborating with a university or institution and using their compute cluster, or ii) purchasing cloud services. The former gives the PHL complete control over the machine and data, but will require IT support for machine maintenance, security, and networking (see below). In contrast, the latter usually comes with dedicated IT staff. In both cases, the PHL will have to write a data policy, in order to determine what data is allowed on the compute machine (whether it is internal or external), as well as how sequencing data and metadata are separated.  
-
-Network speeds should be at minimum 10 Mbps, but preferably 100 Mbps to 1 Gbps (BioNumerics 7.6 Training, July 2018). Increased speeds help with i) transferring sequence data from the sequencer to the compute engine, and ii) transferring data from the World Wide Web onto the compute engine. The former matters regardless where the compute engine is; the latter matters much less if the compute engine is part of the cloud.  
-
-The are different challenges to buying versus renting compute solutions. Buying the compute hardware will require significant support from IT, and the physical components (for both computers and networks) may need to be upgraded every few years. As an example, the Broad Institute maintained their own compute cluster for many years, but finally ran out of both power and space for the machines and data storage. Their solution was to move to and pay for cloud services (personal communication with Danny Park). In contrast, the most difficult part of “renting” compute hardware is drawing service contracts between the state and the institution. For example, the Minnesota State Public Health Laboratory utilizes the compute cluster at the Minnesota SuperComputing Institute (MSI); the contract took about 6 months to negotiate. In contrast, Colorado Department of Public Health and Environment (CDPHE) utilized Google Compute Engine, since the state had a pre-existing contract with Google. 
-
-The most general cloud options include Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Engine. In addition, there are multiple other services that use these cloud options to provide more specialized services, including BaseSpace and DNA Nexus. The advantage to the latter is that they may already have created contracts with AWS, Microsoft, or Google to ensure that their cloud environment is HIPAA or code of federal regulations (CFR) compliant.
+This knowledge can be obtained at the trainings offered by the Bioinformatics Training Laboratories (**Chapter 7**), CDC AMD Academy, and APHL.
 
 
 
